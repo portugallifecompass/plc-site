@@ -28,7 +28,22 @@ DURACOES = {
     "sKj7SaRgl6o": "PT4M8S",   "ECnct105JV0": "PT4M28S", "ttFby22DOFE": "PT3M17S",
     "j0G6ShPWd44": "PT2M51S",  "1R3qsRKGIkg": "PT3M17S", "oKxJHpxJSQg": "PT3M20S",
     "9CXVyx99F1E": "PT3M11S",  "JvW3NlYoH_k": "PT3M21S", "Ghx8KynGTbA": "PT3M26S",
-    "TOGdqwQ3TPY": "PT3M33S",  "j6RRm1KF2_E": "PT3M21S",
+    "TOGdqwQ3TPY": "PT3M33S",
+    # 02/12/2026 - as nove seguintes NAO vem do Studio: vem do campo
+    # lengthSeconds da pagina publica de cada video, lida SEM sessao
+    # (credentials:omit), que e o que qualquer visitante obtem.
+    # A primeira substitui a do video antigo do Ep11, que ficou PRIVADO;
+    # sem ela o VideoObject do guia do Golden Visa saia sem "duration",
+    # que e o defeito 9 da revisao de 27/08 a reabrir.
+    "2v9vnwGJ8-s": "PT3M43S",   # Ep11, 223 s
+    "_RwXwHBAEH8": "PT4M42S",   # Ep13, 282 s
+    "RxmwObkxbk4": "PT4M11S",   # Ep14, 251 s
+    "nbEni2Ikk-4": "PT4M12S",   # Ep15, 252 s
+    "kO4Tnj2MZMY": "PT4M14S",   # Ep16, 254 s
+    "d_9ieJ2udxM": "PT4M25S",   # Ep17, 265 s
+    "SMoDjTPHUf4": "PT4M4S",    # Ep18, 244 s
+    "RKqnspwCcUM": "PT11M28S",  # Ep19, 688 s
+    "UumG4EBm97M": "PT3M56S",   # Ep20, 236 s
 }
 
 # --------------------------------------------------------------------------
