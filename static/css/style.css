@@ -112,6 +112,7 @@ img{max-width:100%;display:block}
 .site-footer a{display:block;color:#aab4c2;margin:6px 0}
 .site-footer a:hover{color:var(--gold-l)}
 .rules-chip{display:inline-block;margin-top:14px;border:1px solid rgba(201,162,39,.55);color:var(--gold-l);font-size:.68rem;letter-spacing:.18em;font-weight:700;padding:5px 11px;border-radius:999px}
+.last-reviewed{display:block;margin-top:9px;color:#8b95a3;font-size:.72rem;letter-spacing:.04em;font-style:italic}
 .footer-disclaimer{border-top:1px solid rgba(245,247,250,.12);padding-top:22px;font-size:.8rem;color:#7e8898;max-width:860px}
 .footer-copy{margin-top:14px;font-size:.8rem;color:#7e8898}
 
