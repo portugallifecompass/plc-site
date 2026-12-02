@@ -241,6 +241,38 @@ def is_live(ep):
         return ep.get("status") == "published"
 
 
+def _fuso_estreia(d):
+    """02/12/2026 - a regra anterior era
+
+        fuso = "+01:00" if "-04-" <= d[4:8] <= "-10-" else "+00:00"
+
+    ou seja uma comparacao de TEXTO sobre o mes. Trata OUTUBRO INTEIRO como hora
+    de verao, mas Portugal volta a UTC+0 no ULTIMO DOMINGO de Outubro - em 2026,
+    dia 25.
+
+    MEDIDO no Ep16, de 30/10/2026: o video ficou publico em
+    2026-10-30T10:00:00-07:00 = 17:00:00 UTC, que em Lisboa sao 17:00. O cartao
+    trazia data-live-at 2026-10-30T17:00:00+01:00, que sao 16:00 UTC - ou seja
+    virava para "Published" UMA HORA ANTES, a prometer publico um video ainda
+    privado, que e exactamente o erro que atributos_estreia() existe para evitar.
+    Controlo no episodio anterior: o Ep15, de 23/10, com Lisboa ainda em UTC+1,
+    ficou publico as 16:00:30 UTC contra as 16:00:00 do cartao - meio minuto, e no
+    sentido certo. A diferenca entre os dois casos e a mudanca da hora.
+    O simetrico de 26 a 31 de Marco virava uma hora TARDE, que e o sentido
+    inofensivo.
+
+    Passa a perguntar-se ao fuso real. A guarda e a mesma do _hora_portugal():
+    se a base de fusos nao existir, cai-se na regra antiga em vez de rebentar.
+    """
+    try:
+        from zoneinfo import ZoneInfo
+        dt = _datetime.fromisoformat("%sT%02d:00:00" % (d, HORA_ESTREIA))
+        off = dt.replace(tzinfo=ZoneInfo("Europe/Lisbon")).utcoffset()
+        return "+%02d:00" % int(off.total_seconds() // 3600)
+    except Exception:
+        return "+01:00" if "-04-" <= d[4:8] <= "-10-" else "+00:00"
+
+
 def atributos_estreia(ep):
     """01/09/2026 - a palavra Published deixa de depender do build.
 
@@ -256,8 +288,7 @@ def atributos_estreia(ep):
     antes, que e' o erro que importa evitar (prometer publico o que e' privado).
     """
     d = ep["date"]
-    # Julho a Outubro em Portugal continental: UTC+01:00. Novembro a Marco: Z.
-    fuso = "+01:00" if "-04-" <= d[4:8] <= "-10-" else "+00:00"
+    fuso = _fuso_estreia(d)
     return ('data-live-at="%sT17:00:00%s" data-yt="%s" data-yt-channel="%s" '
             'data-date-label="%s"' % (d, fuso, ep["url"], YT_CHANNEL, ep["date_label"]))
 
