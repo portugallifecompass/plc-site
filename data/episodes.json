@@ -165,8 +165,8 @@
     "date_label": "9 October 2026",
     "status": "published",
     "slug": "portugal-fintech-vs-banks",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Is Your Money Actually in a Bank? What the Deposit Guarantee Covers"
   },
   {
     "num": 14,
@@ -178,8 +178,8 @@
     "date_label": "16 October 2026",
     "status": "published",
     "slug": "portugal-minimum-banking-services",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Minimum Banking Services: What a Bank Can and Cannot Refuse"
   },
   {
     "num": 15,
@@ -191,8 +191,8 @@
     "date_label": "23 October 2026",
     "status": "published",
     "slug": "portugal-rent-or-buy",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Rent or Buy in Portugal: What the Tax Code Actually Triggers"
   },
   {
     "num": 16,
@@ -204,8 +204,8 @@
     "date_label": "30 October 2026",
     "status": "published",
     "slug": "portugal-irs-tax-table",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Portugal's Income Tax Table: What the Second Column Does"
   },
   {
     "num": 17,
@@ -217,8 +217,8 @@
     "date_label": "6 November 2026",
     "status": "published",
     "slug": "portugal-cost-of-living",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Portugal's Cost of Living: How to Read the Official Numbers"
   },
   {
     "num": 18,
@@ -230,8 +230,8 @@
     "date_label": "13 November 2026",
     "status": "published",
     "slug": "portugal-tax-residency-183-days",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Portugal Tax Residency: The 183 Days Are Not a Calendar Year"
   },
   {
     "num": 19,
@@ -243,8 +243,8 @@
     "date_label": "20 November 2026",
     "status": "published",
     "slug": "portugal-moving-checklist",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Moving to Portugal: The Order the Law Imposes"
   },
   {
     "num": 20,
@@ -256,7 +256,7 @@
     "date_label": "27 November 2026",
     "status": "published",
     "slug": "portugal-inheritance-stamp-duty",
-    "guide": false,
-    "guide_title": ""
+    "guide": true,
+    "guide_title": "Portugal Has No Inheritance Tax, But Stamp Duty Still Applies"
   }
 ]

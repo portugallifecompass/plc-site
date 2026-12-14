@@ -66,6 +66,15 @@ RELACIONADOS = {
     "portugal-self-employed-social-security":["d7-visa-income-requirements", "ifici-portugal-20-percent-tax", "portugal-tax-mistakes"],
     "portugal-crypto-taxes":                ["portugal-tax-mistakes", "portugal-property-capital-gains", "portugal-golden-visa-remote-work"],
     "portugal-golden-visa-remote-work":     ["d7-visa-income-requirements", "portugal-self-employed-social-security", "ifici-portugal-20-percent-tax"],
+    # 14/12/2026 - lote de Dezembro: os dois primeiros dos oito guias em divida (Ep13 a Ep20).
+    "portugal-irs-tax-table":               ["portugal-tax-residency-183-days", "portugal-tax-mistakes", "ifici-portugal-20-percent-tax"],
+    "portugal-tax-residency-183-days":      ["portugal-irs-tax-table", "portugal-double-taxation-treaties", "portugal-foreign-pension-tax"],
+    "portugal-inheritance-stamp-duty":      ["portugal-tax-residency-183-days", "portugal-property-purchase-taxes", "portugal-crypto-taxes"],
+    "portugal-minimum-banking-services":    ["nif-fiscal-representative-portugal", "portugal-tax-residency-183-days", "portugal-tax-mistakes"],
+    "portugal-fintech-vs-banks":            ["portugal-minimum-banking-services", "portugal-tax-residency-183-days", "portugal-crypto-taxes"],
+    "portugal-rent-or-buy":                 ["portugal-property-purchase-taxes", "portugal-property-capital-gains", "portugal-inheritance-stamp-duty"],
+    "portugal-cost-of-living":              ["portugal-irs-tax-table", "portugal-rent-or-buy", "portugal-moving-checklist"],
+    "portugal-moving-checklist":            ["portugal-tax-residency-183-days", "portugal-minimum-banking-services", "nif-fiscal-representative-portugal"],
 }
 
 EP_POR_SLUG = {e["slug"]: e for e in EPISODES}
@@ -318,12 +327,12 @@ def build_index():
     <a class="btn btn-gold" href="{YT_CHANNEL}" rel="noopener">▶ Watch on YouTube</a>
     <a class="btn btn-ghost" href="/checklist/">Get the free 2026 Checklist</a>
   </div>
-  <p class="hero-chip">RULES AS OF JULY 2026 · VERIFIED AT THE SOURCE</p>
+  <p class="hero-chip">RULES DATED ON EVERY PAGE · VERIFIED AT THE SOURCE</p>
 </div></section>
 
 <section class="section"><div class="container">
   <h2 class="section-h">Episodes</h2>
-  <p class="section-sub">A new episode every Thursday. Guides for each episode are being published here through August–September 2026.</p>
+  <p class="section-sub">A new episode every Thursday. Guides are published episode by episode; the ones still to come are marked below.</p>
   <div class="ep-grid">{cards}</div>
 </div></section>
 
@@ -332,7 +341,7 @@ def build_index():
   <p class="section-sub">Because we show our work. Three rules govern everything we publish:</p>
   <div class="method-grid">
     <div class="method-card"><h3>Official sources only</h3><p>Every legal and tax statement is verified against the Diário da República (consolidated legislation), the Portal das Finanças, AIMA and EUR-Lex — never against blogs, forums or "probable" references.</p></div>
-    <div class="method-card"><h3>Dated rules</h3><p>Portuguese rules change every year. Everything we publish carries its verification date — "Rules as of July 2026" — and gets updated when the law moves.</p></div>
+    <div class="method-card"><h3>Dated rules</h3><p>Portuguese rules change every year. Every page carries the month its rules were read at the source, and is re-dated when it is read again.</p></div>
     <div class="method-card"><h3>Not advice — and we say so</h3><p>We give you the verified map, not a personal route. Every video and page tells you plainly when it's time to talk to a qualified professional.</p></div>
   </div>
 </div></section>
@@ -390,10 +399,10 @@ def build_guides():
     content = f'''
 <div class="page-head"><div class="container">
   <h1>Guides</h1>
-  <p class="rules-chip">RULES AS OF JULY 2026</p>
+  <p class="rules-chip">EACH GUIDE CARRIES ITS OWN VERIFICATION DATE</p>
 </div></div>
 <section class="section"><div class="container">
-  <p class="section-sub">Written, source-verified guides for every episode. Every legal statement below is checked against official Portuguese sources — the remaining guides are being published through August–September 2026.</p>
+  <p class="section-sub">Written, source-verified guides for every episode. Every legal statement below is checked against official Portuguese sources; the episodes whose guide is still to come are marked below.</p>
   <div class="ep-grid">{items}</div>
 </div></section>'''
     # 30/08/2026 - ItemList com os guias que existem, pela ordem em que sao
